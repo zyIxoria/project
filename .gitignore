@@ -1,0 +1,71 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual Environment
+venv/
+env/
+emotion_ai/
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# VSCode
+.vscode/
+
+# PyCharm
+.idea/
+
+# Logs
+logs/
+*.log
+
+# Model outputs
+outputs/models/*.pt
+outputs/models/*.pth
+outputs/models/*.bin
+outputs/models/*.pkl
+
+# Training outputs
+outputs/logs/
+outputs/figures/
+outputs/reports/
+
+# Dataset cache
+.cache/
+huggingface/
+datasets/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Streamlit cache
+.streamlit/secrets.toml
+
+# Large datasets (optional)
+data/raw/
+data/processed/
+
+# Temporary files
+temp/
+tmp/
+
+# Environment variables
+.env
+
+# Torch cache
+*.ckpt
+
+# Tensorboard
+runs/
+
+# Build
+dist/
+build/
+
+# CSV generated files (optional)
+*.csv
